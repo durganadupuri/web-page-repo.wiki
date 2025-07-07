@@ -1,1 +1,2 @@
-# Welcome to the web-page-repo wiki!
+# Welcome to the web-page-repo 
+Tesla shares dropped nearly 7% on premarket Nasdaq session after billionaire founder Elon Musk announced his intent to create a political party over the weekend. Shares have lost 16.86% year-to-date (YTD) in 2025. 
